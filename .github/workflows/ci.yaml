@@ -24,4 +24,4 @@ jobs:
       - name: Flake check
         run: nix flake check -L
       - name: Build Space and CLI
-        run: nix build --no-link .#default .#hf-bench
+        run: nix build --no-link .#default .#space
