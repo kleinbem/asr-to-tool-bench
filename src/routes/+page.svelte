@@ -179,7 +179,7 @@ function prettyPhenom(p: string): string {
 						</div>
 						<div class="space-y-2">
 							{#each phenomena as ph (ph)}
-								{@const score = row.by_phenomenon[ph]}
+								{const score = $derived(row.by_phenomenon[ph])}
 								{#if score}
 									<div>
 										<div class="mb-1 flex justify-between text-xs text-slate-300">

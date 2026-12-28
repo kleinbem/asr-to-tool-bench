@@ -48,7 +48,7 @@ buildNpmPackage (finalAttrs: {
     ];
   };
 
-  npmDepsHash = "sha256-QJh5p6k3SDdHkLc1XZhYjFqpAuK9M62maGy45DrHQek=";
+  npmDepsHash = "sha256-tdH5oG+ZP57bdF63WjjuG1qRFVAKuLCrLuePaosn1DU=";
   # no-link: standard buildNpmPackage option when unpacking git lockfile entries (@kleinbem/web-config).
   makeCacheWritable = true;
 
